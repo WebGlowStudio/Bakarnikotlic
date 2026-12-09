@@ -227,7 +227,7 @@ textarea.inp{resize:vertical}
   .ml.two li:nth-last-child(2){border-bottom:1px dashed rgba(246,236,220,.08)}
 }
 @media (max-width:620px){
-  .sec-h .intro,.ft .wrap{padding-right:88px}
+  .ft .wrap{padding-right:88px}
   .form,.mapph,.evc,.info,.book>.rv,.loc>.info{margin-right:64px}
   .ph figcaption{padding-right:64px}
   .hero-fig{margin-right:0}
@@ -260,4 +260,4 @@ textarea.inp{resize:vertical}
   .dm span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv.pre{opacity:1;transform:none}}
-@media (max-width:620px){.menu{padding-right:84px}.ft{padding-bottom:170px}}
+@media (max-width:620px){.ft{padding-bottom:170px}}

@@ -41,9 +41,14 @@
 
   /* floating DM: hidden while it would overlap the hero photo, shown after scrolling */
   var dm=d.querySelector('.dm'),fig=d.querySelector('.hero-fig .frame');
+  var cenoInView=false,mob=window.matchMedia('(max-width:767px)');
+  var ceno=d.getElementById('cenovnik');
+  if(ceno&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(es){cenoInView=es[0].isIntersecting;dmCheck()},{threshold:0}).observe(ceno);
+  }
   function dmCheck(){
     var a=dm.getBoundingClientRect(),f=fig.getBoundingClientRect();
-    var off=f.right>a.left&&f.left<a.right&&f.bottom>a.top&&f.top<a.bottom;
+    var off=(f.right>a.left&&f.left<a.right&&f.bottom>a.top&&f.top<a.bottom)||(mob.matches&&cenoInView);
     if(off&&dm.contains(d.activeElement))d.activeElement.blur();
     dm.classList.toggle('off',off);
     if(off){dm.setAttribute('aria-hidden','true');dm.setAttribute('tabindex','-1')}else{dm.removeAttribute('aria-hidden');dm.removeAttribute('tabindex')}
