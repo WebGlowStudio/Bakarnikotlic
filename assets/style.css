@@ -188,6 +188,8 @@ textarea.inp{resize:vertical}
 /* floating DM */
 .dm{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:60;display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 24px 0 18px;border-radius:999px;background:linear-gradient(135deg,#d79468,#b56a43);color:#1c100b;text-decoration:none;font-weight:500;font-size:15.5px;letter-spacing:.03em;border:1px solid #e3ab84;box-shadow:0 18px 34px -12px rgba(0,0,0,.8);transition:transform .25s ease}
 .dm:hover{transform:translateY(-3px)}
+.dm{transition:transform .25s ease,opacity .35s ease}
+.dm.off{opacity:0;pointer-events:none;transform:translateY(12px)}
 .dm svg{width:23px;height:23px;fill:none;stroke:#1c100b;stroke-width:1.7;flex:none}
 .dm svg .f{fill:#1c100b;stroke:none}
 
@@ -225,7 +227,7 @@ textarea.inp{resize:vertical}
   .ml.two li:nth-last-child(2){border-bottom:1px dashed rgba(246,236,220,.08)}
 }
 @media (max-width:620px){
-  .sec-h .intro,.ft .wrap{padding-right:64px}
+  .sec-h .intro,.ft .wrap{padding-right:88px}
   .form,.mapph,.evc,.info,.book>.rv,.loc>.info{margin-right:64px}
   .ph figcaption{padding-right:64px}
   .hero-fig{margin-right:0}

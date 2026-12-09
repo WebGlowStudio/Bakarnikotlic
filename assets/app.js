@@ -38,4 +38,15 @@
       var s=f.querySelector('button[type=submit]');if(s){s.disabled=true;s.style.opacity='.55';s.style.cursor='default'}
     });
   }
+
+  /* floating DM: hidden while it would overlap the hero photo, shown after scrolling */
+  var dm=d.querySelector('.dm'),fig=d.querySelector('.hero-fig .frame');
+  function dmCheck(){
+    var a=dm.getBoundingClientRect(),f=fig.getBoundingClientRect();
+    var off=f.right>a.left&&f.left<a.right&&f.bottom>a.top&&f.top<a.bottom;
+    if(off&&dm.contains(d.activeElement))d.activeElement.blur();
+    dm.classList.toggle('off',off);
+    if(off){dm.setAttribute('aria-hidden','true');dm.setAttribute('tabindex','-1')}else{dm.removeAttribute('aria-hidden');dm.removeAttribute('tabindex')}
+  }
+  dmCheck();window.addEventListener('scroll',dmCheck,{passive:true});window.addEventListener('resize',dmCheck);
 })();
