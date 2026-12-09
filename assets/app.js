@@ -68,4 +68,10 @@
   }
   function req(){if(!ticking){ticking=true;requestAnimationFrame(dmCheck)}}
   dmCheck();window.addEventListener('scroll',req,{passive:true});window.addEventListener('resize',req);window.addEventListener('load',req);
+  var rvUntil=0,rvRunning=false;
+  function rvLoop(){dmCheck();if(Date.now()<rvUntil)requestAnimationFrame(rvLoop);else rvRunning=false}
+  function rvStart(){rvUntil=Date.now()+1000;if(!rvRunning){rvRunning=true;requestAnimationFrame(rvLoop)}}
+  d.addEventListener('transitionrun',function(e){if(e.target.classList&&e.target.classList.contains('rv')&&e.propertyName==='transform')rvStart()},true);
+  d.addEventListener('transitionend',function(e){if(e.target.classList&&e.target.classList.contains('rv'))req()},true);
+  d.addEventListener('animationend',req,true);
 })();
