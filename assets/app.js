@@ -40,9 +40,9 @@
   }
 
   /* floating DM: hidden while it would overlap the hero photo, an image, the map card, or any text/control (checked on every scroll) */
-  var dm=d.querySelector('.dm'),fig=d.querySelector('.hero-fig .frame');
-  var boxes=[].slice.call(d.querySelectorAll('main img,.mapph .pin,.hero-fig .frame'));
-  var controls=[].slice.call(d.querySelectorAll('input,select,textarea,button:not(.burger)'));
+  var dm=d.querySelector('.dm'),fig=d.querySelector('.hero-bg');
+  var boxes=[].slice.call(d.querySelectorAll('main img,.mapph .pin,.hero-bg'));
+  var controls=[].slice.call(d.querySelectorAll('input,select,textarea,button:not(.burger),a.btn,.poster,.form,.mapph,.pin'));
   var texts=[];(function(){var wk=d.createTreeWalker(d.body,NodeFilter.SHOW_TEXT),n;while(n=wk.nextNode()){if(!n.textContent.trim())continue;var pe=n.parentElement;if(pe.closest('.dm,.hd,.skip'))continue;texts.push(n)}})();
   function hit(a,r){var m=4;return r.width>0&&r.height>0&&r.right>a.left-m&&r.left<a.right+m&&r.bottom>a.top-m&&r.top<a.bottom+m}
   var ticking=false,lastOff=null;

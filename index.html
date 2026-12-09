@@ -25,7 +25,7 @@
 <meta name="twitter:title" content="Pivnica Bakarni kotlić | Točeno pivo i pab u Kragujevcu">
 <meta name="twitter:description" content="Pivnica Bakarni kotlić u Kragujevcu: točeno i flaširano pivo, zalogaji uz pivo, prenosi utakmica i svirke. Pogledajte cenovnik i rezervišite sto.">
 <meta name="twitter:image" content="https://webglowstudio.github.io/Bakarnikotlic/assets/img/og.jpg">
-<link rel="preload" as="image" href="assets/img/hero-1600.webp" imagesrcset="assets/img/hero-800.webp 800w, assets/img/hero-1600.webp 1600w" imagesizes="(max-width:980px) 92vw, 600px" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/hero-1600.webp" imagesrcset="assets/img/hero-800.webp 800w, assets/img/hero-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/playfair-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/playfair-latin-ext.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/jost-latin.woff2" crossorigin>
@@ -36,7 +36,7 @@
 <a class="skip" href="#main">Preskoči na sadržaj</a>
 <header class="hd" id="hd">
   <div class="wrap hd-in">
-    <a class="brand" href="#top" aria-label="Pivnica Bakarni kotlić, početak"><svg class="logo" aria-hidden="true" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="none" stroke="#c9835a" stroke-width="2"/><path d="M19 25c0-5 5.5-8 13-8s13 3 13 8z" fill="#f6ecdc"/><path d="M19 25h26v25a3 3 0 0 1-3 3H22a3 3 0 0 1-3-3z" fill="#e0a23f"/><path d="M45 30h4.5a3.5 3.5 0 0 1 3.5 3.5v7a3.5 3.5 0 0 1-3.5 3.5H45" fill="none" stroke="#e8b48a" stroke-width="3.2"/><path d="M25.5 30v18M32 30v18M38.5 30v18" stroke="#b87a26" stroke-width="1.8"/></svg><span><b>Bakarni kotlić</b><small>Pivnica · Kragujevac</small></span></a>
+    <a class="brand" href="#top" aria-label="Pivnica Bakarni kotlić, početak"><svg class="logo" aria-hidden="true" viewBox="0 0 64 64"><rect x="1" y="1" width="62" height="62" fill="#241610"/><rect x="1" y="1" width="62" height="62" fill="none" stroke="#c9835a" stroke-width="2"/><rect x="5.5" y="5.5" width="53" height="53" fill="none" stroke="#c9835a" stroke-width=".8" opacity=".7"/><path d="M4 4h5v1.2H5.2V9H4zM60 4h-5v1.2h3.8V9H60zM4 60h5v-1.2H5.2V55H4zM60 60h-5v-1.2h3.8V55H60z" fill="#e0a23f"/><path d="M17 26c0-5 5.5-8 13-8s13 3 13 8z" fill="#f6ecdc"/><path d="M17 26h26v23a3 3 0 0 1-3 3H20a3 3 0 0 1-3-3z" fill="#e0a23f"/><path d="M43 31h4a3.5 3.5 0 0 1 3.5 3.5v6A3.5 3.5 0 0 1 47 44h-4" fill="none" stroke="#e8b48a" stroke-width="3"/><path d="M23.5 31v16M30 31v16M36.5 31v16" stroke="#b87a26" stroke-width="1.8"/></svg><span><b>Bakarni kotlić</b><small>Pivnica · Kragujevac</small></span></a>
     <nav class="nav" id="nav" aria-label="Glavni meni"><a href="#atmosfera">Atmosfera</a><a href="#cenovnik">Cenovnik</a><a href="#dogadjaji">Događaji</a><a href="#kontakt">Kontakt</a><a class="btn btn-c" href="#rezervacija">Rezerviši sto</a></nav>
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Otvori meni" data-open="Otvori meni" data-close="Zatvori meni"><span></span></button>
   </div>
@@ -44,23 +44,21 @@
 
 <main id="main">
 <section class="hero" id="top">
+  <div class="hero-bg"><img src="assets/img/hero-1600.webp" srcset="assets/img/hero-800.webp 800w, assets/img/hero-1600.webp 1600w" sizes="100vw" width="1600" height="1068" alt="Barmen toči svetlo pivo iz bakarne slavine u staklenu kriglu" fetchpriority="high" decoding="async"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
   <div class="wrap hero-in">
     <div class="hero-txt">
       <p class="eyebrow"><svg class="orn-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.6 6.3 6.8.6-5.2 4.5 1.6 6.6L12 17l-5.8 3.5 1.6-6.6L2.6 9.4l6.8-.6z" fill="#e0a23f"/></svg>Pivnica · Kragujevac</p>
       <h1>Točeno pivo, <span class="hl">prava mera pene</span> i dobra ekipa</h1>
       <p class="lead">Dobro ohlađene krigle, bakarne slavine i tamno drvo. Kod nas se pivo toči polako, a prenosi utakmica i svirke uživo pune veče.</p>
       <div class="cta-row"><a class="btn btn-c" href="#rezervacija">Rezerviši sto</a><a class="btn btn-o" href="#cenovnik">Pogledaj cenovnik</a></div>
-      <ul class="chips">
-        <li>8 piva na točilici</li>
-        <li>Prenosi utakmica</li>
-        <li>Svirke petkom i subotom</li>
-      </ul>
     </div>
-    <figure class="hero-fig">
-      <div class="frame"><img src="assets/img/hero-1600.webp" srcset="assets/img/hero-800.webp 800w, assets/img/hero-1600.webp 1600w" sizes="(max-width:980px) 92vw, 600px" width="1600" height="1068" alt="Barmen toči svetlo pivo iz bakarne slavine u staklenu kriglu" fetchpriority="high" decoding="async"></div>
-      <figcaption class="tag"><span class="tag-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h9v12H6z"/><path d="M15 11h2.5a2 2 0 0 1 0 4H15"/><path d="M6 8c0-2 2-3 4.5-3S15 6 15 8"/></svg></span><span><b>Sveže točeno</b><small>Direktno iz slavine</small></span></figcaption>
-    </figure>
   </div>
+  <ul class="hero-strip" aria-label="U ponudi">
+    <li><svg class="orn-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.6 6.3 6.8.6-5.2 4.5 1.6 6.6L12 17l-5.8 3.5 1.6-6.6L2.6 9.4l6.8-.6z" fill="#e0a23f"/></svg>8 piva na točilici</li>
+    <li><svg class="orn-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.6 6.3 6.8.6-5.2 4.5 1.6 6.6L12 17l-5.8 3.5 1.6-6.6L2.6 9.4l6.8-.6z" fill="#e0a23f"/></svg>Prenosi utakmica</li>
+    <li><svg class="orn-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.6 6.3 6.8.6-5.2 4.5 1.6 6.6L12 17l-5.8 3.5 1.6-6.6L2.6 9.4l6.8-.6z" fill="#e0a23f"/></svg>Svirke petkom i subotom</li>
+  </ul>
 </section>
 
 <section class="sec" id="atmosfera">
@@ -127,10 +125,33 @@
 <section class="sec" id="dogadjaji">
   <div class="wrap">
     <div class="sec-h rv"><p class="eyebrow"><svg class="orn-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.6 6.3 6.8.6-5.2 4.5 1.6 6.6L12 17l-5.8 3.5 1.6-6.6L2.6 9.4l6.8-.6z" fill="#e0a23f"/></svg>Događaji</p><h2>Utakmice i svirke</h2><p class="intro">Za velike mečeve i večeri uz živu muziku sto je najbolje rezervisati unapred.</p></div>
-    <div class="ev">
-      <article class="evc rv"><span class="ev-day">Svaki meč</span><h3>Prenosi utakmica</h3><p>Fudbal, košarka i velika takmičenja na velikim ekranima, uz točeno pivo i zalogaje za celo društvo.</p><a class="lnk" href="#rezervacija">Rezerviši sto za utakmicu</a></article>
-      <article class="evc rv"><span class="ev-day">Petak i subota</span><h3>Svirke uživo</h3><p>Akustične svirke, rok i domaći hitovi vikendom od 21h. Ulaz je slobodan, a mesta su ograničena.</p><a class="lnk" href="#rezervacija">Rezerviši sto za svirku</a></article>
-      <article class="evc rv"><span class="ev-day">Po dogovoru</span><h3>Proslave i druženja</h3><p>Rođendani, proslave posle posla i okupljanja ekipa. Dogovaramo raspored stolova i ponudu.</p><a class="lnk" href="#rezervacija">Pošalji upit</a></article>
+    <div class="posters">
+      <article class="poster rv">
+        <div class="poster-media"><img src="assets/img/enterijer.webp" width="1000" height="667" alt="Enterijer pivnice od tamnog drveta sa šankom, visokim stolicama i policama" loading="lazy" decoding="async"></div>
+        <div class="poster-txt">
+          <p class="poster-kicker"><span class="poster-no">01</span><span class="ev-day">Svaki meč</span></p>
+          <h3>Prenosi utakmica</h3>
+          <p>Fudbal, košarka i velika takmičenja na velikim ekranima, uz točeno pivo i zalogaje za celo društvo.</p>
+          <a class="btn btn-o" href="#rezervacija">Rezerviši sto za utakmicu</a>
+        </div>
+      </article>
+      <article class="poster poster-rev rv">
+        <div class="poster-media"><img src="assets/img/usluzivanje.webp" width="1000" height="650" alt="Konobar sipa pivo iz flaše gostu za stolom" loading="lazy" decoding="async"></div>
+        <div class="poster-txt">
+          <p class="poster-kicker"><span class="poster-no">02</span><span class="ev-day">Petak i subota</span></p>
+          <h3>Svirke uživo</h3>
+          <p>Akustične svirke, rok i domaći hitovi vikendom od 21h. Ulaz je slobodan, a mesta su ograničena.</p>
+          <a class="btn btn-o" href="#rezervacija">Rezerviši sto za svirku</a>
+        </div>
+      </article>
+      <article class="poster poster-type rv">
+        <div class="poster-txt">
+          <p class="poster-kicker"><span class="poster-no">03</span><span class="ev-day">Po dogovoru</span></p>
+          <h3>Proslave i druženja</h3>
+          <p>Rođendani, proslave posle posla i okupljanja ekipa. Dogovaramo raspored stolova i ponudu.</p>
+          <a class="btn btn-c" href="#rezervacija">Pošalji upit</a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -180,7 +201,7 @@
 
 <footer class="ft">
   <div class="wrap ft-in">
-    <div class="ft-brand"><svg class="logo" aria-hidden="true" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="none" stroke="#c9835a" stroke-width="2"/><path d="M19 25c0-5 5.5-8 13-8s13 3 13 8z" fill="#f6ecdc"/><path d="M19 25h26v25a3 3 0 0 1-3 3H22a3 3 0 0 1-3-3z" fill="#e0a23f"/><path d="M45 30h4.5a3.5 3.5 0 0 1 3.5 3.5v7a3.5 3.5 0 0 1-3.5 3.5H45" fill="none" stroke="#e8b48a" stroke-width="3.2"/><path d="M25.5 30v18M32 30v18M38.5 30v18" stroke="#b87a26" stroke-width="1.8"/></svg><span><b>Bakarni kotlić</b><small>Pivnica · Kragujevac</small></span></div>
+    <div class="ft-brand"><svg class="logo" aria-hidden="true" viewBox="0 0 64 64"><rect x="1" y="1" width="62" height="62" fill="#241610"/><rect x="1" y="1" width="62" height="62" fill="none" stroke="#c9835a" stroke-width="2"/><rect x="5.5" y="5.5" width="53" height="53" fill="none" stroke="#c9835a" stroke-width=".8" opacity=".7"/><path d="M4 4h5v1.2H5.2V9H4zM60 4h-5v1.2h3.8V9H60zM4 60h5v-1.2H5.2V55H4zM60 60h-5v-1.2h3.8V55H60z" fill="#e0a23f"/><path d="M17 26c0-5 5.5-8 13-8s13 3 13 8z" fill="#f6ecdc"/><path d="M17 26h26v23a3 3 0 0 1-3 3H20a3 3 0 0 1-3-3z" fill="#e0a23f"/><path d="M43 31h4a3.5 3.5 0 0 1 3.5 3.5v6A3.5 3.5 0 0 1 47 44h-4" fill="none" stroke="#e8b48a" stroke-width="3"/><path d="M23.5 31v16M30 31v16M36.5 31v16" stroke="#b87a26" stroke-width="1.8"/></svg><span><b>Bakarni kotlić</b><small>Pivnica · Kragujevac</small></span></div>
     <div class="ft-links"><a href="#cenovnik">Cenovnik</a><a href="#dogadjaji">Događaji</a><a href="#rezervacija">Rezervacija</a><a href="#kontakt">Kontakt</a></div>
   </div>
   <div class="wrap ft-bot">
